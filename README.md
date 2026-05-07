@@ -9,7 +9,7 @@ regions, products and customer segments.
 - **Performance Analysis - Sales Trends** — Analysis of sales performance over time, highlighting growth trends and seasonality patterns
 - **Customer Insights - Segmentation & Value** — Analysis of customer segments, value contribution and purchasing behavior 
 - **Product Analysis - Category Performance** — Analysis of product categories ans sub-categories, highlighting key revenue and profitability drivers
-- **Geographic Analysis - Regional Performance** — Analyzing regional sales performance and identifying geographic groth opportunities 
+- **Geographic Analysis - Regional Performance** — Analyzing regional sales performance and identifying geographic growth opportunities 
 - **Advanced Analytics - Key Drivers**
 - **Advanced Analytics - Sales Drivers**
 
